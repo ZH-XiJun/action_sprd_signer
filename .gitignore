@@ -1,0 +1,3 @@
+# Signing images and generated public-key blobs
+*.img
+*.bin
